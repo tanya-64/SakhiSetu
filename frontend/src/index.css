@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Karla", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.font-serif {
+  font-family: "Fraunces", Georgia, serif;
+  font-optical-sizing: auto;
+}
+
+/* Subtle woven cotton / khadi surface texture (pure CSS, zero image overhead) */
+.cloth-surface {
+  background-color: #FAF8F5;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(139, 111, 78, 0.025) 0px,
+      rgba(139, 111, 78, 0.025) 1px,
+      transparent 1px,
+      transparent 6px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(27, 67, 50, 0.018) 0px,
+      rgba(27, 67, 50, 0.018) 1px,
+      transparent 1px,
+      transparent 8px
+    );
+}
+
+.khadi-band {
+  background-color: #F3EDE2;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(139, 111, 78, 0.03) 0px,
+      rgba(139, 111, 78, 0.03) 1px,
+      transparent 1px,
+      transparent 5px
+    );
+}
+
+/* Woven saree-border accent strip (subtle kasavu / zari inspiration) */
+.saree-border-bar {
+  height: 4px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #1B4332 0px,
+    #1B4332 22px,
+    #D97706 22px,
+    #D97706 30px,
+    #C26D4A 30px,
+    #C26D4A 42px,
+    #FAF8F5 42px,
+    #FAF8F5 48px
+  );
+  opacity: 0.72;
+}
+
+/* Saree-drape organic curved frame for photography */
+.drape-photo {
+  border-radius: 44% 12% 38% 12% / 14% 24% 14% 24%;
+}
+
+.drape-photo-alt {
+  border-radius: 12% 44% 12% 38% / 24% 14% 24% 14%;
+}
+
+/* Stitched fabric ribbon button */
+.stitch-btn {
+  border-radius: 20px 6px 20px 6px;
+  position: relative;
+}
+.stitch-btn::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border-radius: 17px 4px 17px 4px;
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+.stitch-btn-light {
+  border-radius: 20px 6px 20px 6px;
+  position: relative;
+}
+.stitch-btn-light::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border-radius: 17px 4px 17px 4px;
+  border: 1px dashed rgba(154, 75, 43, 0.32);
+  pointer-events: none;
+}
